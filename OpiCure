@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>OptiCura AI — Eye-Based Wellness Insights</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">OptiCura</div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#science">Science</a>
+        <a href="#modules">Modules</a>
+        <a href="#reports">Reports</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="btn-primary">Start Scan</a>
+      </nav>
+
+      <div class="lang-switch">
+        <span>Language:</span>
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="fr">FR</button>
+        <button data-lang="ar">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container">
+
+      <!-- EN -->
+      <div data-lang-block="en" class="active">
+        <h1>OptiCura AI — Whole‑Body Wellness Insights Through Your Eyes</h1>
+        <p>Non‑invasive AI analysis inspired by scientific research.</p>
+      </div>
+
+      <!-- FR -->
+      <div data-lang-block="fr">
+        <h1>OptiCura AI — Indicateurs de bien‑être à travers vos yeux</h1>
+        <p>Analyse non invasive basée sur la recherche scientifique.</p>
+      </div>
+
+      <!-- AR -->
+      <div data-lang-block="ar" class="rtl">
+        <h1>OptiCura AI — مؤشرات العافية من خلال العين</h1>
+        <p>تحليل غير جراحي مدعوم بالذكاء الاصطناعي وبحث علمي.</p>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#scan" class="btn-primary">Start Scan</a>
+        <a href="#sample" class="btn-secondary">View Sample Report</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCIENCE -->
+  <section id="science">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>Why the Eyes?</h2>
+        <p>Your eyes reflect systemic wellness. Modern research shows correlations between ocular biomarkers and stress, fatigue, metabolic load and recovery.</p>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Pourquoi les yeux ?</h2>
+        <p>Vos yeux reflètent votre bien‑être global. La recherche moderne montre des corrélations entre les biomarqueurs oculaires et le stress, la fatigue, la charge métabolique et la récupération.</p>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>لماذا العين؟</h2>
+        <p>عيناك تعكسان صحة جسمك. تُظهر الأبحاث الحديثة ارتباطات بين مؤشرات العين والإجهاد والتعب والعبء الأيضي والتعافي.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section id="modules" class="section-light">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>What OptiCura Measures</h2>
+        <div class="grid-3">
+          <div class="card">Stress & Fatigue</div>
+          <div class="card">Cardio‑Metabolic Load</div>
+          <div class="card">Screen Strain</div>
+          <div class="card">Hydration & Lifestyle</div>
+          <div class="card">Recovery</div>
+          <div class="card">Professional Indicators</div>
+        </div>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Ce que mesure OptiCura</h2>
+        <div class="grid-3">
+          <div class="card">Stress & fatigue</div>
+          <div class="card">Charge cardio‑métabolique</div>
+          <div class="card">Fatigue numérique</div>
+          <div class="card">Hydratation & mode de vie</div>
+          <div class="card">Récupération</div>
+          <div class="card">Indicateurs professionnels</div>
+        </div>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>ما الذي يقيسه OptiCura؟</h2>
+        <div class="grid-3">
+          <div class="card">الإجهاد والتعب</div>
+          <div class="card">العبء القلبي الأيضي</div>
+          <div class="card">إجهاد الشاشة</div>
+          <div class="card">الترطيب ونمط الحياة</div>
+          <div class="card">التعافي</div>
+          <div class="card">مؤشرات مهنية</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REPORTS -->
+  <section id="reports">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>Reports</h2>
+        <p>Clear, structured wellness reports with comparisons and trends.</p>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Rapports</h2>
+        <p>Des rapports de bien‑être clairs, structurés, avec comparaisons et tendances.</p>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>التقارير</h2>
+        <p>تقارير عافية واضحة ومنظمة مع مقارنات واتجاهات.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section-light">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>Pricing</h2>
+        <div class="grid-3">
+          <div class="price-card">
+            <h3>Starter</h3>
+            <p>Free</p>
+          </div>
+          <div class="price-card">
+            <h3>Pro</h3>
+            <p>€19/month</p>
+          </div>
+          <div class="price-card">
+            <h3>Professional</h3>
+            <p>€49/month</p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Tarifs</h2>
+        <div class="grid-3">
+          <div class="price-card">
+            <h3>Starter</h3>
+            <p>Gratuit</p>
+          </div>
+          <div class="price-card">
+            <h3>Pro</h3>
+            <p>19€/mois</p>
+          </div>
+          <div class="price-card">
+            <h3>Professionnel</h3>
+            <p>49€/mois</p>
+          </div>
+        </div>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>الأسعار</h2>
+        <div class="grid-3">
+          <div class="price-card">
+            <h3>المبتدئ</h3>
+            <p>مجاني</p>
+          </div>
+          <div class="price-card">
+            <h3>Pro</h3>
+            <p>19€ شهرياً</p>
+          </div>
+          <div class="price-card">
+            <h3>Professional</h3>
+            <p>49€ شهرياً</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>Contact</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="Name" />
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="Message"></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Contact</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="Nom" />
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="Message"></textarea>
+          <button type="submit" class="btn-primary">Envoyer</button>
+        </form>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>تواصل معنا</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="الاسم" />
+          <input type="email" placeholder="البريد الإلكتروني" />
+          <textarea placeholder="الرسالة"></textarea>
+          <button type="submit" class="btn-primary">إرسال</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LEGAL -->
+  <section id="legal" class="section-light">
+    <div class="container">
+
+      <div data-lang-block="en" class="active">
+        <h2>Legal</h2>
+        <p>OptiCura is a wellness tool, not a medical device. It does not diagnose, treat, or prevent disease.</p>
+      </div>
+
+      <div data-lang-block="fr">
+        <h2>Mentions légales</h2>
+        <p>OptiCura est un outil de bien‑être, pas un dispositif médical. Il ne diagnostique pas et ne remplace pas un avis professionnel.</p>
+      </div>
+
+      <div data-lang-block="ar" class="rtl">
+        <h2>الشروط القانونية</h2>
+        <p>OptiCura أداة عافية وليست جهازاً طبياً. لا تشخص ولا تعالج ولا تمنع الأمراض.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>OptiCura — Wellness insights through the eyes.</p>
+    </div>
+  </footer>
+
+  <!-- JS FILES -->
+  <script src="js/lang.js"></script>
+  <script src="js/ui.js"></script>
+
+</body>
+</html>
